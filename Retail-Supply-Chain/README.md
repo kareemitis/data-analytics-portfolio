@@ -4,7 +4,7 @@ An end-to-end data warehouse and business intelligence project built using SQL S
 
 ## 📊 Demo & Overview
 
-- **LinkedIn Post:** [View Project Insights](ADD_YOUR_LINKEDIN_POST_URL)
+- **LinkedIn Post:** [View Project Insights](https://lnkd.in/p/eQA6J6Rg)
 - **SQL Scripts & Data Warehouse:** Includes Bronze data validation, Silver transformations, Gold star schema, and the database diagram.
 - **Power BI Report:** Four interactive dashboard pages connected to the Gold layer.
 
